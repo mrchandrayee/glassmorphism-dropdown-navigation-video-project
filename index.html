@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090510">
+  <title>Glassmorphism Dropdown — CSS Navigation Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="title-band">
+    <h1>Glassmorphism Dropdown</h1>
+    <p>CSS Navigation Menu</p>
+  </header>
+
+  <main class="scene">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="#" aria-label="Brand home">Brand<span>.</span></a>
+      <ul class="nav-links">
+        <li class="dropdown">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="explore-menu">Explore <span class="chevron">⌄</span></button>
+          <div class="dropdown-menu" id="explore-menu">
+            <a href="#dark-themes">Dark Themes</a>
+            <a href="#glass-effects">Glass Effects</a>
+            <a href="#ui-patterns">UI Patterns</a>
+          </div>
+        </li>
+        <li><a href="#showcase">Showcase</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn" href="#join">Join Now</a>
+      <button class="mobile-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+
+    <section class="hero" id="showcase">
+      <span class="eyebrow">MODERN UI / CSS EXPERIMENT</span>
+      <h2>Make your navigation<br><span>feel like glass.</span></h2>
+      <p>A clean glassmorphism dropdown menu floating over a rich abstract backdrop.</p>
+      <a class="btn hero-btn" href="#join">Explore the design</a>
+    </section>
+    <div class="bottom-note">Frosted glass · Smooth dropdown · Responsive layout</div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
